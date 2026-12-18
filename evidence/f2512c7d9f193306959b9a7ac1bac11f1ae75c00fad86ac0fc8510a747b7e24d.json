@@ -1,0 +1,1 @@
+{"model": "gemini-3.1-flash-lite", "seconds": 0.539852499961853, "tokens": {"promptTokenCount": 750, "candidatesTokenCount": 23, "totalTokenCount": 773, "promptTokensDetails": [{"modality": "TEXT", "tokenCount": 750}], "serviceTier": "standard"}, "answer": {"indices": [], "reason": "No swapped latitude and longitude coordinates detected."}}

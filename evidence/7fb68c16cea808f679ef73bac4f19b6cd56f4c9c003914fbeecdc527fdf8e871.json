@@ -1,0 +1,1 @@
+{"model": "gemini-3.1-flash-lite", "seconds": 1.0653337999829091, "tokens": {"promptTokenCount": 654, "candidatesTokenCount": 27, "totalTokenCount": 681, "promptTokensDetails": [{"modality": "TEXT", "tokenCount": 654}], "serviceTier": "standard"}, "answer": {"indices": [], "reason": "All dates conform to ISO 8601 format."}}

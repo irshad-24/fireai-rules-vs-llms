@@ -1,0 +1,1 @@
+{"model": "gemini-3.1-flash-lite", "seconds": 0.9656965999747626, "tokens": {"promptTokenCount": 1197, "candidatesTokenCount": 29, "totalTokenCount": 1226, "promptTokensDetails": [{"modality": "TEXT", "tokenCount": 1197}], "serviceTier": "standard"}, "answer": {"indices": [], "reason": "No records found where closed_date is earlier than created_date"}}

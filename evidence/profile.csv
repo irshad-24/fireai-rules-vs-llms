@@ -1,0 +1,15 @@
+issue,count,example IDs
+missing unique_key,0,
+missing created_date,0,
+missing closed_date,199,"59890208,59893091,59893790"
+missing agency,0,
+missing complaint_type,0,
+missing descriptor,673,"59891533,59889741,59887962"
+missing status,0,
+missing resolution_description,262,"59890208,59893072,59893073"
+missing incident_zip,169,"59893030,59893870,59892459"
+missing borough,0,
+missing latitude,213,"59892201,59892477,59892296"
+missing longitude,213,"59892201,59892477,59892296"
+closed before creation,3,"59871154,59871155,59878738"
+duplicate key,0,

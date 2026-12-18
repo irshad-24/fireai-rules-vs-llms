@@ -1,0 +1,1 @@
+{"model": "gemini-3.1-flash-lite", "seconds": 0.6539968000142835, "tokens": {"promptTokenCount": 407, "candidatesTokenCount": 23, "totalTokenCount": 430, "promptTokensDetails": [{"modality": "TEXT", "tokenCount": 407}], "serviceTier": "standard"}, "answer": {"indices": [], "reason": "All latitude values are valid numeric types."}}

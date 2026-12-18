@@ -1,0 +1,128 @@
+[
+  {
+    "problem": "schema",
+    "scope": "batch",
+    "method": "rule",
+    "affected": 20,
+    "severity": "high",
+    "reason": "Unexpected schema",
+    "detail": [
+      "descriptor",
+      "detail"
+    ],
+    "action": "Quarantine batch"
+  },
+  {
+    "problem": "type",
+    "scope": "batch",
+    "method": "rule",
+    "affected": 20,
+    "severity": "high",
+    "reason": "Latitude dtype changed",
+    "detail": [
+      "float64",
+      "object"
+    ],
+    "action": "Quarantine batch"
+  },
+  {
+    "problem": "date_format",
+    "scope": "row",
+    "row": 17,
+    "method": "rule",
+    "affected": 1,
+    "severity": "review",
+    "reason": "Created date fails the expected 2023 ISO prefix",
+    "action": "Review before publishing"
+  },
+  {
+    "problem": "swapped",
+    "scope": "row",
+    "row": 0,
+    "method": "rule",
+    "affected": 1,
+    "severity": "high",
+    "reason": "Coordinate outside the NYC bounding box",
+    "action": "Review before publishing"
+  },
+  {
+    "problem": "exact",
+    "scope": "row",
+    "row": 11,
+    "method": "rule",
+    "affected": 1,
+    "severity": "review",
+    "reason": "All fields repeat an earlier row",
+    "action": "Review before publishing"
+  },
+  {
+    "problem": "near",
+    "scope": "row",
+    "row": 9,
+    "method": "rule",
+    "affected": 1,
+    "severity": "review",
+    "reason": "Repeated ID with changes or matching time, location, agency and complaint",
+    "action": "Review before publishing"
+  },
+  {
+    "problem": "null_spike",
+    "scope": "row",
+    "row": 0,
+    "method": "statistical",
+    "affected": 1,
+    "severity": "review",
+    "reason": "Missing descriptor in an agency above the 2% threshold",
+    "action": "Review before publishing"
+  },
+  {
+    "problem": "chronology",
+    "scope": "row",
+    "row": 2,
+    "method": "rule",
+    "affected": 1,
+    "severity": "high",
+    "reason": "Closure precedes creation",
+    "action": "Review before publishing"
+  },
+  {
+    "problem": "zip_pair",
+    "scope": "row",
+    "row": 0,
+    "method": "rule",
+    "affected": 1,
+    "severity": "review",
+    "reason": "ZIP and borough pair absent in training",
+    "action": "Review before publishing"
+  },
+  {
+    "problem": "topic_pair",
+    "scope": "row",
+    "row": 12,
+    "method": "rule",
+    "affected": 1,
+    "severity": "review",
+    "reason": "Complaint and descriptor pair absent in training",
+    "action": "Review before publishing"
+  },
+  {
+    "problem": "status_text",
+    "scope": "row",
+    "row": 7,
+    "method": "rule",
+    "affected": 1,
+    "severity": "review",
+    "reason": "Closed status with open or pending language",
+    "action": "Review before publishing"
+  },
+  {
+    "problem": "pii",
+    "scope": "row",
+    "row": 7,
+    "method": "rule",
+    "affected": 1,
+    "severity": "high",
+    "reason": "Contact pattern in free text",
+    "action": "Restrict access and redact"
+  }
+]

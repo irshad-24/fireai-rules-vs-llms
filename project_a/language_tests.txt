@@ -1,0 +1,50 @@
+35 1500000|Resident age 35 salary 15 lakh no deductions
+26 1250000|Meri umar 26 hai, resident, meri tankhwa 12.5 lakh, koi deduction nahi
+25 780000|I am 25, resident, I earn 780k no claims
+40 700000|Resident. Salary: ₹7,00,000. Age 40. No deductions.
+29 1050000|age 29 salary 10.5 LPA resident no claims
+33 600000|Meri salary hai 6 lac. Resident age 33 no deductions
+45 990000|Salary INR 990000, aged 45, resident, no deductions
+61 300000|Resident aged 61 income 3 lakhs no deductions
+80 500000|I am 80. Resident, pay 500000, no claims
+59 1200000|Indian resident, age 59, gross salary of 12 lakh no deductions
+60 1600000 c80=150000|Resident age 60 salary 16 lakh 80C 1.5 lakh no other deductions
+44 1700000 nps=50000|age 44 resident pay 17 LPA NPS 50k no other deductions
+31 2000000 c80=90000 nps=45000|80C 90k and NPS 45k. Salary 20 lakh resident age 31 no other deductions
+38 1800000 basic=600000 hra=300000 rent=240000 metro=True|Age 38 resident salary 18 lakh basic 6 lakh hra 3 lakh rent 240000 metro no other deductions
+39 1500000 basic=500000 hra=250000 rent=215000 metro=False|Resident non-metro age 39 salary 15 lac rent 215k HRA 250k basic 500k no other deductions
+48 2200000 parents=50000 senior_parent=True|Resident aged 48 salary 22 LPA parents insurance 50k senior parent no other deductions
+30 800000 health=25000 senior_spouse=False|Age 30 resident salary 8 lakh health insurance 25k no spouse no other deductions
+42 2400000 interest=200000|Resident age 42 income 24 lakh home loan interest 2 lakh no other deductions
+62 1000000 health=50000 senior_spouse=True|Age 62 resident pay 10 LPA senior spouse health insurance 50k no other deductions
+23 350000|Meri tankhwa 350000, umar 23 resident no claims
+50 5000000|Resident age 50 salary Rs. 5000000 no deductions
+27 900000|I am 27 resident kamata hoon 9 lac koi deduction nahi
+70 1300000 c80=100000|Resident salary 1300000 age 70 80C 100000 no other deductions
+36 1400000 nps=35000|NPS 35000 age 36 resident salary 14 lpa no other deductions
+41 750000|Resident aged 41. Salary = 750000. No deductions.
+?|resident age 35 salary 15 lakh 80C 1 lakh and 80D 25000 no other deductions
+?|resident age 35 salary 15 lakh no deductions 12 lakh
+?|resident age 35 salary 15 lakh no deductions income unknown
+?|I earn 85000 monthly, resident age 30 no claims
+?|Mera rent 15k per month hai
+?|Age 34 resident salary 18 lakh rent 240000 no other deductions
+?|Resident age 33 salary 11 LPA 80C 1 lakh 80C 2 lakh no other deductions
+?|resident age 32 salary 15 lakh parents insurance 40k no other deductions
+?|resident age 41 salary 9 LPA health insurance 15000 no other deductions
+?|Resident age 22 salary 7 lakh and salary 9 lakh no deductions
+?|Age 28 resident salary 15 lakh no deductions but NPS 10000
+?|I am 45 and resident salary 12 lakh
+?|Age 18 earn 200000 no deductions
+?|NRI age 26 salary 12 LPA no deductions
+?|Resident pay 500000 no claims
+?|Resident age 31 age 32 salary 11 lakh no claims
+?|Resident age 40 salary 15 lakh plus dividend 30k no claims
+?|Resident age 45 CTC 24 lakh no deductions
+?|Meri umar 29 resident tankhwa 9 lakh or 11 lakh no deductions
+?|Resident age 37 salary 9 lakh basic 8 lakh HRA 2 lakh rent 1 lakh metro no other deductions
+?|Resident age 38 salary 14 lakh 80C 100k NPS unknown no other deductions
+?|Resident age 0 salary 9 lakh no claims
+?|resident age 32 salary 800000 bonus 100000 no deductions
+?|Age 50 resident salary around 50 lakh no claims
+?|Resident age 40 salary 18 lakh rent 2 lakh basic 6 lakh hra 2 lakh no other deductions

@@ -1,0 +1,1 @@
+{"model": "gemini-3.1-flash-lite", "seconds": 0.9700007000355981, "tokens": {"promptTokenCount": 400, "candidatesTokenCount": 26, "totalTokenCount": 426, "promptTokensDetails": [{"modality": "TEXT", "tokenCount": 400}], "serviceTier": "standard"}, "answer": {"indices": [], "reason": "All ZIP codes are geographically consistent with their respective boroughs."}}

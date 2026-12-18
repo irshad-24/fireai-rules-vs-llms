@@ -1,0 +1,81 @@
+Official observations matched: 30/30 profiles, 60/60 totals
+Checking test_review.py
+ ............
+----------------------------------------------------------------------
+Ran 12 tests in 0.695s
+
+OK
+
+Checking page5.py
+Migration replay | 402 matched inputs | wrong new totals | wall ms
+rules 2024 286 21.379
+rules 2025 0 21.566
+compiled 2024 286 22.875
+compiled 2025 0 28.212
+direct 2024 263 1.621
+direct 2025 237 0.784
+Direct 2024 recorded request seconds total / p50 / p95 100.13756149983965 4.8196370999794445 7.305496399989352
+Direct 2025 recorded request seconds total / p50 / p95 102.51999620004788 4.620280999981333 8.316660000011325
+Recorded local us               us  compiled_us
+0.50   35.784999    33.800001
+0.95  146.510498   136.293502
+B revised request seconds 0.50    0.776683
+0.95    1.172534
+Name: seconds, dtype: float64
+B projected tokens per million row checks 29843750.0
+A projected tokens per 1000 initial cases 141756.21890547263
+old exact on first pass 112
+new exact on first pass 282
+baseline shifted hits / 50 0 control alerts / 1000 2
+ID with changed fields shifted hits / 50 50 control alerts / 1000 0
+ 
+Checking run_all.py
+Verified entries 30 matches 30
+{'hits': 2500, 'labels': 2500, 'clean_alarm': 0.038, 'rows_sec': 32068}
+      exact  stable  stale_error
+year                            
+2024    402     402            0
+2025    402     402          286
+monthly totals month                   78
+requests           3224723
+with_descriptor    3185405
+located            3176144
+zips               3186203
+dtype: int64
+Median us 46.806749992356345 47.222599982887914
+Reference run Linux-6.18.64-x86_64
+Checking audit_results.py
+Checking retest.py
+Checking extended.py
+rules median promotion ms over 21 updates 0.1345
+prompt median promotion ms over 21 updates 0.1939
+compiled median promotion ms over 21 updates 0.1235
+rows                  1200
+missing_descriptor      35
+missing_zip             13
+missing_latitude        15
+missing_close           20
+reversed                 0
+dtype: int64
+Matched 20-row macro means batch           control_alarm    recall
+method                                 
+Gemini revised       0.087500  0.916667
+rule                 0.000000  1.000000
+stat                 0.016667  1.000000
+B token sums prompt        13435
+non_prompt      890
+dtype: int64
+A token sums prompt        32909
+non_prompt    81063
+dtype: int64
+ 
+Paired exact       sum  size
+year           
+2024   55   402
+2025   54   402
+Stable 40 of 40. Exact pairs 0 of 400
+B macro rates batch
+control    0.087500
+dirty      0.916667
+Name: rate, dtype: float64 Tokens 14325 Seconds 19.80388419976225
+Offline replay passed. External calculator status is reported separately above.

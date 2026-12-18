@@ -1,0 +1,1 @@
+{"model": "gemini-3.1-flash-lite", "seconds": 0.9660915999556892, "tokens": {"promptTokenCount": 675, "candidatesTokenCount": 36, "totalTokenCount": 711, "promptTokensDetails": [{"modality": "TEXT", "tokenCount": 675}], "serviceTier": "standard"}, "answer": {"indices": [7, 8, 15], "reason": "Status is Closed but resolution description states the request remains open."}}

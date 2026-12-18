@@ -1,0 +1,37 @@
+problem,method,control_alarm,recall
+chronology,Gemini revised,0.0,1.0
+chronology,rule,0.0,1.0
+chronology,stat,0.0,1.0
+date_format,Gemini revised,0.0,1.0
+date_format,rule,0.0,1.0
+date_format,stat,0.0,1.0
+exact,Gemini revised,0.0,1.0
+exact,rule,0.0,1.0
+exact,stat,0.0,1.0
+near,Gemini revised,0.0,1.0
+near,rule,0.0,1.0
+near,stat,0.0,1.0
+null_spike,Gemini revised,0.0,1.0
+null_spike,rule,0.0,1.0
+null_spike,stat,0.0,1.0
+pii,Gemini revised,0.05,1.0
+pii,rule,0.0,1.0
+pii,stat,0.15,1.0
+schema,Gemini revised,1.0,1.0
+schema,rule,0.0,1.0
+schema,stat,0.0,1.0
+status_text,Gemini revised,0.0,1.0
+status_text,rule,0.0,1.0
+status_text,stat,0.05,1.0
+swapped,Gemini revised,0.0,1.0
+swapped,rule,0.0,1.0
+swapped,stat,0.0,1.0
+topic_pair,Gemini revised,0.0,1.0
+topic_pair,rule,0.0,1.0
+topic_pair,stat,0.0,1.0
+type,Gemini revised,0.0,0.0
+type,rule,0.0,1.0
+type,stat,0.0,1.0
+zip_pair,Gemini revised,0.0,1.0
+zip_pair,rule,0.0,1.0
+zip_pair,stat,0.0,1.0

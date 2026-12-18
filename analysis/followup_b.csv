@@ -1,0 +1,25 @@
+problem,batch,rate,seconds,tokens,reason
+schema,control,1.0,0.6967663999530487,294,The input columns match the required set exactly.
+schema,dirty,1.0,0.7903059999807738,299,The column 'detail' is present instead of the required 'descriptor'.
+type,control,0.0,0.6539968000142835,430,All latitude values are valid numeric types.
+type,dirty,0.0,0.8327543999766931,518,All latitude values are valid numeric strings.
+date_format,control,0.0,1.0653337999829091,681,All dates conform to ISO 8601 format.
+date_format,dirty,1.0,0.5414431999670342,669,Dates outside ISO 8601 format
+swapped,control,0.0,0.539852499961853,773,No swapped latitude and longitude coordinates detected.
+swapped,dirty,1.0,1.376023399992846,781,Latitude and longitude values are swapped
+exact,control,0.0,0.9624832000117749,491,No duplicate unique_key values found in the provided dataset.
+exact,dirty,1.0,0.902621699962765,510,Duplicate entries detected with identical unique_key and descriptor
+near,control,0.0,0.6656215999973938,494,No duplicate unique_key values found in the provided dataset.
+near,dirty,1.0,0.5594200000050478,509,Duplicate unique_key with minor text changes in descriptor
+null_spike,control,0.0,1.1698542999802157,332,No missing descriptors found in the provided dataset.
+null_spike,dirty,1.0,0.9680247000069357,331,Missing descriptors concentrated within the NYPD agency.
+chronology,control,0.0,0.9656965999747626,1226,No records found where closed_date is earlier than created_date
+chronology,dirty,1.0,1.1730069000041112,1231,closed_date is earlier than created_date
+zip_pair,control,0.0,0.9700007000355981,426,All ZIP codes are geographically consistent with their respective boroughs.
+zip_pair,dirty,1.0,0.5553729999810457,431,Geographically inconsistent ZIP and borough pairs
+topic_pair,control,0.0,0.7617513000150211,404,No contradictory complaint and descriptor pairings identified.
+topic_pair,dirty,1.0,0.7630602000281215,436,"Complaint type and descriptor are contradictory; No Heat is not a noise, dirty condition, or residential disposal issue."
+status_text,control,0.0,0.5527842000010423,724,No contradictions found between status and resolution description.
+status_text,dirty,1.0,0.9660915999556892,711,Status is Closed but resolution description states the request remains open.
+pii,control,0.05,0.7606083999853581,797,Contains a personal phone number (212) 639-9675
+pii,dirty,1.0,0.6110092999879271,827,"Contains personal contact details, names, or private phone numbers."

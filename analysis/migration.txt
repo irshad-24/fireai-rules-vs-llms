@@ -1,0 +1,21 @@
+Migration replay | 402 matched inputs | wrong new totals | wall ms
+rules 2024 286 42.358
+rules 2025 0 41.621
+compiled 2024 286 57.338
+compiled 2025 0 46.438
+direct 2024 263 1.381
+direct 2025 237 0.663
+Direct 2024 recorded request seconds total / p50 / p95 100.13756149983965 4.8196370999794445 7.305496399989352
+Direct 2025 recorded request seconds total / p50 / p95 102.51999620004788 4.620280999981333 8.316660000011325
+Recorded local us               us  compiled_us
+0.50   35.784999    33.800001
+0.95  146.510498   136.293502
+B revised request seconds 0.50    0.776683
+0.95    1.172534
+Name: seconds, dtype: float64
+B projected tokens per million row checks 29843750.0
+A projected tokens per 1000 initial cases 141756.21890547263
+old exact on first pass 112
+new exact on first pass 282
+baseline shifted hits / 50 0 control alerts / 1000 2
+ID with changed fields shifted hits / 50 50 control alerts / 1000 0

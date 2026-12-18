@@ -1,0 +1,1 @@
+{"model": "gemini-3.1-flash-lite", "seconds": 0.9680247000069357, "tokens": {"promptTokenCount": 300, "candidatesTokenCount": 31, "totalTokenCount": 331, "promptTokensDetails": [{"modality": "TEXT", "tokenCount": 300}], "serviceTier": "standard"}, "answer": {"indices": [0, 2, 5], "reason": "Missing descriptors concentrated within the NYPD agency."}}

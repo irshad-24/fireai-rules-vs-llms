@@ -1,0 +1,1 @@
+{"model": "gemini-3.1-flash-lite", "seconds": 0.7606083999853581, "tokens": {"promptTokenCount": 756, "candidatesTokenCount": 41, "totalTokenCount": 797, "promptTokensDetails": [{"modality": "TEXT", "tokenCount": 756}], "serviceTier": "standard"}, "answer": {"indices": [3], "reason": "Contains a personal phone number (212) 639-9675"}}

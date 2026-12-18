@@ -1,0 +1,1 @@
+{"model": "gemini-3.1-flash-lite", "seconds": 1.595837600005325, "tokens": {"promptTokenCount": 14, "candidatesTokenCount": 11, "totalTokenCount": 25, "promptTokensDetails": [{"modality": "TEXT", "tokenCount": 14}], "serviceTier": "standard"}, "answer": {"status": "connected"}}

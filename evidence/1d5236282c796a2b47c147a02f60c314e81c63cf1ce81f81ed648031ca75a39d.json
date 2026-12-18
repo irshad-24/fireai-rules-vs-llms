@@ -1,0 +1,1 @@
+{"model": "gemini-3.1-flash-lite", "seconds": 0.6110092999879271, "tokens": {"promptTokenCount": 778, "candidatesTokenCount": 49, "totalTokenCount": 827, "promptTokensDetails": [{"modality": "TEXT", "tokenCount": 778}], "serviceTier": "standard"}, "answer": [{"indices": [7, 14, 15], "reason": "Contains personal contact details, names, or private phone numbers."}]}

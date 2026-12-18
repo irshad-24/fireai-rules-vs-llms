@@ -1,0 +1,1 @@
+{"model": "gemini-3.1-flash-lite", "seconds": 1.1730069000041112, "tokens": {"promptTokenCount": 1197, "candidatesTokenCount": 34, "totalTokenCount": 1231, "promptTokensDetails": [{"modality": "TEXT", "tokenCount": 1197}], "serviceTier": "standard"}, "answer": {"indices": [2, 7, 19], "reason": "closed_date is earlier than created_date"}}

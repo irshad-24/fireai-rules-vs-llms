@@ -1,0 +1,6 @@
+{
+  "model": "gemini-3.1-flash-lite",
+  "section": "compiler",
+  "temperature": 0,
+  "source": "65c7202966f4061f0d79fa00055c23ea341f10b3035b77de16ffd54635e9e207"
+}

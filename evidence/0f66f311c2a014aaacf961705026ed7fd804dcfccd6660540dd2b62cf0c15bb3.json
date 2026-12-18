@@ -1,0 +1,1 @@
+{"model": "gemini-3.1-flash-lite", "seconds": 1.1698542999802157, "tokens": {"promptTokenCount": 308, "candidatesTokenCount": 24, "totalTokenCount": 332, "promptTokensDetails": [{"modality": "TEXT", "tokenCount": 308}], "serviceTier": "standard"}, "answer": {"indices": [], "reason": "No missing descriptors found in the provided dataset."}}

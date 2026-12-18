@@ -1,0 +1,1 @@
+{"model": "gemini-3.1-flash-lite", "seconds": 1.376023399992846, "tokens": {"promptTokenCount": 750, "candidatesTokenCount": 31, "totalTokenCount": 781, "promptTokensDetails": [{"modality": "TEXT", "tokenCount": 750}], "serviceTier": "standard"}, "answer": {"indices": [0, 1, 17], "reason": "Latitude and longitude values are swapped"}}

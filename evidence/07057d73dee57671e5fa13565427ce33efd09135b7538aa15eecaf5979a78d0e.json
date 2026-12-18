@@ -1,0 +1,1 @@
+{"model": "gemini-3.1-flash-lite", "seconds": 0.7617513000150211, "tokens": {"promptTokenCount": 381, "candidatesTokenCount": 23, "totalTokenCount": 404, "promptTokensDetails": [{"modality": "TEXT", "tokenCount": 381}], "serviceTier": "standard"}, "answer": {"indices": [], "reason": "No contradictory complaint and descriptor pairings identified."}}

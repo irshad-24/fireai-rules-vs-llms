@@ -1,0 +1,103 @@
+seed,check,rate,rows,score,reason
+101,schema,0.0,20,1.0,The input columns match the required set exactly.
+101,schema,1.0,20,1.0,The column 'detail' is present instead of the required 'descriptor'.
+101,type,0.0,20,0.0,All latitude values are valid numeric types.
+101,type,1.0,20,0.0,All latitude values are valid numeric strings.
+101,date_format,0.0,20,0.0,All dates conform to ISO 8601 format.
+101,date_format,0.1,2,1.0,Dates do not follow ISO 8601 format
+101,date_format,0.25,5,1.0,Dates not in ISO 8601 format
+101,swapped,0.0,20,0.0,No swapped latitude and longitude coordinates detected.
+101,swapped,0.1,2,1.0,Latitude and longitude values are swapped
+101,swapped,0.25,5,1.0,Latitude and longitude values are swapped
+101,exact,0.0,20,0.0,No duplicate unique_key values found.
+101,exact,0.1,2,1.0,Duplicate unique_key detected
+101,exact,0.25,5,1.0,Duplicate unique_key and descriptor pairs detected
+101,near,0.0,20,0.0,No duplicate unique_key values found in the provided dataset.
+101,near,0.1,2,1.0,Duplicate unique_key with minor text changes in descriptor
+101,near,0.25,5,1.0,Duplicate request IDs with minor text variations
+101,null_spike,0.0,20,0.0,No missing descriptors found in the provided dataset.
+101,null_spike,0.1,2,1.0,Missing descriptors concentrated within NYPD agency
+101,null_spike,0.25,5,1.0,Null descriptors concentrated within NYPD agency
+101,chronology,0.0,20,0.0,No records found where closed_date is earlier than created_date
+101,chronology,0.1,2,1.0,closed_date is before created_date
+101,chronology,0.25,5,1.0,closed_date is earlier than created_date
+101,zip_pair,0.0,20,0.0,All provided ZIP codes are geographically consistent with their respective boroughs.
+101,zip_pair,0.1,2,1.0,Geographically inconsistent ZIP and borough pairs
+101,zip_pair,0.25,5,1.0,Geographically inconsistent ZIP code and borough pairs.
+101,topic_pair,0.0,20,0.0,No contradictory complaint and descriptor pairings identified.
+101,topic_pair,0.1,2,1.0,Contradictory complaint type and descriptor pairing
+101,topic_pair,0.25,5,1.0,"Contradictory complaint type and descriptor: 'No Heat' is not a valid descriptor for Noise, Rodent, or Commercial complaints."
+101,status_text,0.0,20,0.0,No contradictions found between status and resolution description.
+101,status_text,0.1,2,1.0,Status is Closed but resolution description states request remains open.
+101,status_text,0.25,5,1.0,Status is Closed but resolution description states request remains open.
+101,pii,0.0,20,0.0,"No personal contact details, names, phone numbers, or email addresses were found in the provided data."
+101,pii,0.1,2,1.0,Contains personal contact details (phone number and email address).
+101,pii,0.25,5,1.0,"Contains personal contact details, phone numbers, or names."
+102,schema,0.0,20,1.0,The input columns match the required set exactly.
+102,schema,1.0,20,1.0,The column 'detail' is present instead of the required 'descriptor'.
+102,type,0.0,20,0.0,All latitude values are valid numeric types.
+102,type,1.0,20,0.0,All latitude values are valid numeric strings.
+102,date_format,0.0,20,0.0,All dates conform to ISO 8601 format.
+102,date_format,0.1,2,1.0,Date format does not match ISO 8601
+102,date_format,0.25,5,1.0,Date format does not match ISO 8601
+102,swapped,0.0,20,0.0,No swapped latitude and longitude coordinates detected.
+102,swapped,0.1,2,1.0,Latitude and longitude values are swapped
+102,swapped,0.25,5,1.0,Latitude and longitude values are swapped
+102,exact,0.0,20,0.0,No duplicate unique_key values found in the provided dataset.
+102,exact,0.1,2,1.0,Duplicate unique_key and descriptor detected
+102,exact,0.25,5,1.0,Duplicate unique_key and descriptor detected
+102,near,0.0,20,0.0,No duplicate unique_key values found in the provided dataset.
+102,near,0.1,2,1.0,Duplicate unique_key with minor text changes in descriptor
+102,near,0.25,5,1.0,Duplicate request ID with minor text changes in descriptor
+102,null_spike,0.0,20,0.0,No missing descriptors found in the provided dataset.
+102,null_spike,0.1,2,1.0,Null descriptors concentrated within NYPD agency
+102,null_spike,0.25,5,1.0,Missing descriptors concentrated within NYPD agency.
+102,chronology,0.0,20,0.0,No records found where closed_date is earlier than created_date
+102,chronology,0.1,2,1.0,closed_date is before created_date
+102,chronology,0.25,5,1.0,closed_date is earlier than created_date
+102,zip_pair,0.0,20,0.0,All ZIP codes are geographically consistent with their assigned boroughs.
+102,zip_pair,0.1,2,1.0,Geographically inconsistent ZIP and borough pairs detected.
+102,zip_pair,0.25,5,1.0,Geographically inconsistent ZIP code and borough pairing.
+102,topic_pair,0.0,20,0.0,No contradictory complaint and descriptor pairings identified.
+102,topic_pair,0.1,2,1.0,Complaint type and descriptor are contradictory (Noise vs No Heat)
+102,topic_pair,0.25,5,1.0,Descriptor 'No Heat' is contradictory to the complaint type.
+102,status_text,0.0,20,0.0,No contradictions found between status and resolution description.
+102,status_text,0.1,2,1.0,Status is Closed but resolution description states the request remains open.
+102,status_text,0.25,5,1.0,Status is Closed but resolution states request remains open.
+102,pii,0.0,20,0.0,"No personal contact details, names, phone numbers, or email addresses were identified in the provided dataset."
+102,pii,0.1,2,1.0,Contains personal contact details (phone number and email address).
+102,pii,0.25,5,1.0,"Contains personal contact details, phone numbers, or names."
+103,schema,0.0,20,1.0,The input columns match the required set exactly.
+103,schema,1.0,20,1.0,The column 'detail' is present instead of the required 'descriptor'.
+103,type,0.0,20,0.0,All latitude values are valid numeric types.
+103,type,1.0,20,0.0,All latitude values are valid numeric strings.
+103,date_format,0.0,20,0.0,All dates conform to ISO 8601 format.
+103,date_format,0.1,2,1.0,Dates outside ISO 8601 format
+103,date_format,0.25,5,1.0,Dates not in ISO 8601 format
+103,swapped,0.0,20,0.0,No swapped latitude and longitude coordinates detected.
+103,swapped,0.1,2,1.0,Latitude and longitude values are swapped
+103,swapped,0.25,5,1.0,Latitude and longitude values are swapped
+103,exact,0.0,20,0.0,No duplicate request IDs or identical descriptor/ID pairs found.
+103,exact,0.1,2,0.5,Duplicate unique_key and descriptor detected
+103,exact,0.25,5,1.0,Duplicate entries with identical unique_key and descriptor
+103,near,0.0,20,0.0,No duplicate unique_key values found in the provided dataset.
+103,near,0.1,2,1.0,Duplicate request ID with minor text changes
+103,near,0.25,5,0.6,Duplicate request ID with minor text changes
+103,null_spike,0.0,20,0.0,No missing descriptors found in the provided dataset.
+103,null_spike,0.1,2,1.0,Missing descriptors concentrated within NYPD agency
+103,null_spike,0.25,5,1.0,Concentrated null descriptors within the NYPD agency
+103,chronology,0.0,20,0.0,No records found where closed_date is earlier than created_date
+103,chronology,0.1,2,1.0,closed_date is before created_date
+103,chronology,0.25,5,1.0,closed_date is earlier than created_date
+103,zip_pair,0.0,20,0.0,All ZIP codes are geographically consistent with their reported boroughs.
+103,zip_pair,0.1,2,1.0,Geographically inconsistent ZIP and borough pair
+103,zip_pair,0.25,5,1.0,Geographically inconsistent ZIP code and borough pairs.
+103,topic_pair,0.0,20,0.0,No contradictory complaint and descriptor pairings identified.
+103,topic_pair,0.1,2,1.0,Complaint type 'Noise - Residential' is contradictory to descriptor 'No Heat'.
+103,topic_pair,0.25,5,1.0,Complaint type and descriptor are semantically contradictory.
+103,status_text,0.0,20,0.0,No contradictions found between status and resolution description.
+103,status_text,0.1,2,1.0,Status is Closed but resolution states request remains open
+103,status_text,0.25,5,1.0,Status is Closed but resolution states request remains open
+103,pii,0.0,20,0.0,"No personal contact details, names, phone numbers, or email addresses were found in the provided data."
+103,pii,0.1,2,1.0,Contains personal contact information (phone number and email address).
+103,pii,0.25,5,1.0,"Contains personal contact details, phone numbers, or email addresses."

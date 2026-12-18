@@ -1,0 +1,1 @@
+{"model": "gemini-3.1-flash-lite", "seconds": 0.902621699962765, "tokens": {"promptTokenCount": 473, "candidatesTokenCount": 37, "totalTokenCount": 510, "promptTokensDetails": [{"modality": "TEXT", "tokenCount": 473}], "serviceTier": "standard"}, "answer": {"indices": [11, 13, 18], "reason": "Duplicate entries detected with identical unique_key and descriptor"}}

@@ -1,0 +1,67 @@
+{
+  "start": "2026-12-18T22:29:17.886206+00:00",
+  "scope": "Guided re-enactment, same operator, fixed order, existing annual references and recorded Gemini responses. No original development or API time.",
+  "trials": [
+    {
+      "method": "hand",
+      "before": {
+        "wrong_new": 286,
+        "missing": 0
+      },
+      "started": "2026-12-18T22:29:24.779278+00:00",
+      "attempts": [
+        {
+          "elapsed_s": 14.437927399994805,
+          "accepted": true
+        }
+      ],
+      "operator_s": 14.437927399994805,
+      "validation_s": 0.022866200015414506,
+      "after": {
+        "wrong_new": 0,
+        "missing": 0
+      }
+    },
+    {
+      "method": "direct",
+      "before": {
+        "wrong_new": 263,
+        "missing": 0
+      },
+      "started": "2026-12-18T22:29:47.136150+00:00",
+      "attempts": [
+        {
+          "elapsed_s": 1.063842800038401,
+          "accepted": true
+        }
+      ],
+      "operator_s": 1.063842800038401,
+      "validation_s": 0.0017472999752499163,
+      "after": {
+        "wrong_new": 237,
+        "missing": 0
+      }
+    },
+    {
+      "method": "compiled",
+      "before": {
+        "wrong_new": 286,
+        "missing": 0
+      },
+      "started": "2026-12-18T22:29:49.830312+00:00",
+      "attempts": [
+        {
+          "elapsed_s": 9.057742200035136,
+          "accepted": true
+        }
+      ],
+      "operator_s": 9.057742200035136,
+      "validation_s": 0.023233699961565435,
+      "after": {
+        "wrong_new": 0,
+        "missing": 0
+      }
+    }
+  ],
+  "completed": "2026-12-18T22:29:58.920429+00:00"
+}

@@ -1,0 +1,3 @@
+rules median promotion ms over 21 updates 0.0738
+prompt median promotion ms over 21 updates 0.1385
+compiled median promotion ms over 21 updates 0.1772

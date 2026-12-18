@@ -1,0 +1,1 @@
+{"model": "gemini-3.1-flash-lite", "seconds": 0.5527842000010423, "tokens": {"promptTokenCount": 700, "candidatesTokenCount": 24, "totalTokenCount": 724, "promptTokensDetails": [{"modality": "TEXT", "tokenCount": 700}], "serviceTier": "standard"}, "answer": {"indices": [], "reason": "No contradictions found between status and resolution description."}}

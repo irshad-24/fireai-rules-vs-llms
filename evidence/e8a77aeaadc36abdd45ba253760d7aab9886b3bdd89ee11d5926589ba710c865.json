@@ -1,0 +1,1 @@
+{"model": "gemini-3.1-flash-lite", "seconds": 0.9624832000117749, "tokens": {"promptTokenCount": 464, "candidatesTokenCount": 27, "totalTokenCount": 491, "promptTokensDetails": [{"modality": "TEXT", "tokenCount": 464}], "serviceTier": "standard"}, "answer": {"indices": [], "reason": "No duplicate unique_key values found in the provided dataset."}}

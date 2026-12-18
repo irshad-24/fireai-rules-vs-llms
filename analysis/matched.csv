@@ -1,0 +1,73 @@
+problem,batch,method,rate
+schema,control,rule,0.0
+schema,control,stat,0.0
+schema,control,Gemini original,0.05
+schema,dirty,rule,1.0
+schema,dirty,stat,1.0
+schema,dirty,Gemini original,0.05
+type,control,rule,0.0
+type,control,stat,0.0
+type,control,Gemini original,1.0
+type,dirty,rule,1.0
+type,dirty,stat,1.0
+type,dirty,Gemini original,1.0
+date_format,control,rule,0.0
+date_format,control,stat,0.0
+date_format,control,Gemini original,1.0
+date_format,dirty,rule,1.0
+date_format,dirty,stat,1.0
+date_format,dirty,Gemini original,1.0
+swapped,control,rule,0.0
+swapped,control,stat,0.0
+swapped,control,Gemini original,1.0
+swapped,dirty,rule,1.0
+swapped,dirty,stat,1.0
+swapped,dirty,Gemini original,0.6666666666666666
+exact,control,rule,0.0
+exact,control,stat,0.0
+exact,control,Gemini original,1.0
+exact,dirty,rule,1.0
+exact,dirty,stat,1.0
+exact,dirty,Gemini original,1.0
+near,control,rule,0.0
+near,control,stat,0.0
+near,control,Gemini original,1.0
+near,dirty,rule,1.0
+near,dirty,stat,1.0
+near,dirty,Gemini original,1.0
+null_spike,control,rule,0.0
+null_spike,control,stat,0.0
+null_spike,control,Gemini original,1.0
+null_spike,dirty,rule,1.0
+null_spike,dirty,stat,1.0
+null_spike,dirty,Gemini original,1.0
+chronology,control,rule,0.0
+chronology,control,stat,0.0
+chronology,control,Gemini original,1.0
+chronology,dirty,rule,1.0
+chronology,dirty,stat,1.0
+chronology,dirty,Gemini original,1.0
+zip_pair,control,rule,0.0
+zip_pair,control,stat,0.0
+zip_pair,control,Gemini original,0.1
+zip_pair,dirty,rule,1.0
+zip_pair,dirty,stat,1.0
+zip_pair,dirty,Gemini original,1.0
+topic_pair,control,rule,0.0
+topic_pair,control,stat,0.0
+topic_pair,control,Gemini original,0.2
+topic_pair,dirty,rule,1.0
+topic_pair,dirty,stat,1.0
+topic_pair,dirty,Gemini original,1.0
+status_text,control,rule,0.0
+status_text,control,stat,0.05
+status_text,control,Gemini original,0.3
+status_text,dirty,rule,1.0
+status_text,dirty,stat,1.0
+status_text,dirty,Gemini original,1.0
+pii,control,rule,0.0
+pii,control,stat,0.15
+pii,control,Gemini original,1.0
+pii,dirty,rule,1.0
+pii,dirty,stat,1.0
+pii,dirty,Gemini original,1.0

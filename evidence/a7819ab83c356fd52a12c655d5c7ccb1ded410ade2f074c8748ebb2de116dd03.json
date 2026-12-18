@@ -1,0 +1,1 @@
+{"model": "gemini-3.1-flash-lite", "seconds": 0.5553729999810457, "tokens": {"promptTokenCount": 399, "candidatesTokenCount": 32, "totalTokenCount": 431, "promptTokensDetails": [{"modality": "TEXT", "tokenCount": 399}], "serviceTier": "standard"}, "answer": {"indices": [0, 6, 14], "reason": "Geographically inconsistent ZIP and borough pairs"}}

@@ -1,0 +1,20 @@
+{
+  "start": "2026-12-18T22:28:44.101973+00:00",
+  "scope": "Guided re-enactment, same operator, fixed order, existing annual references and recorded Gemini responses. No original development or API time.",
+  "trials": [
+    {
+      "method": "hand",
+      "before": {
+        "wrong_new": 286,
+        "missing": 0
+      },
+      "started": "2026-12-18T22:28:49.112286+00:00",
+      "attempts": [
+        {
+          "elapsed_s": 18.432100799982436,
+          "accepted": false
+        }
+      ]
+    }
+  ]
+}
